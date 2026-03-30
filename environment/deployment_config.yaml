@@ -1,0 +1,4 @@
+environment: staging
+version: "2026.03.1"
+replicas: "3"
+owner: platform-team
